@@ -21,6 +21,7 @@ void	process_3(void)
 int	main(void)
 {
 	printf("Hello, World!\n");
+  print("step2\n");
 	return (0);
 }
 
