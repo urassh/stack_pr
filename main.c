@@ -2,6 +2,7 @@
 
 void	process_1(void)
 {
+	printf("hello, process");
 }
 
 void	process_2(void)
