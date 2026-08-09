@@ -1,5 +1,11 @@
 #include <stdio.h>
 
+int sum(int a, int b)
+{
+  a = a;
+  return (a + b);
+}
+
 void	process_1(void)
 {
 }
