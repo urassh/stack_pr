@@ -7,7 +7,7 @@ void process_2(void) {}
 void process_3(void) {}
 
 int main(void) {
-  printf("Hello, World!\n");
+  printf("こんにちは!\n");
   printf("Hello, World!\n");
   printf("Hello, World!\n");
   printf("Hello, World!\n");
